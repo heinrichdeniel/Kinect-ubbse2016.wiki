@@ -16,7 +16,7 @@ The following diagram presents the main components per process:
 The components' descriptions:
 
 * **Extern device**
-    + Kinect
+    + _Kinect _- motion sensing input devices by Microsoft for Xbox 360 and Xbox One
 * **Operating system**
     + Windows
 * **Controller**

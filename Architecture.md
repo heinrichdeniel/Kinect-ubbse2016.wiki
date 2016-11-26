@@ -18,7 +18,7 @@ The components' descriptions:
 * **Extern device**
     + _Kinect_ - motion sensing input devices by Microsoft for Xbox 360 and Xbox One
 * **Operating system**
-    + _Windows_ - a metafamily of graphical operating systems developed, marketed, and sold by Microsoft
+    + _Windows_ - graphical operating systems developed, marketed, and sold by Microsoft
 * **Controller**
     + _Service_
     + _Hand mocement analysis_

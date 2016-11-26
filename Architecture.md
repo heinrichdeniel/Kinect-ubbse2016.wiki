@@ -6,9 +6,9 @@ For further details about the project requirements, consult the [README](https:/
 # Process topology
 The following diagram lays out the process topology of the project:
 
-<img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/process.png" width="250" alt="kep">
+<img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/process.jpg" width="250" alt="process">
 
 #Components
 The following diagram presents the main components per process:
 
-<img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/process.png" width="250" alt="kep">
+<img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/Diagram.jpg" width="400" alt="compontents">

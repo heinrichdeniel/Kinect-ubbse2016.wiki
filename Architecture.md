@@ -11,4 +11,4 @@ The following diagram lays out the process topology of the project:
 #Components
 The following diagram presents the main components per process:
 
-<img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/Diagram.jpg" width="600" alt="compontents">
+<img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/Diagram.jpg" width="800" alt="compontents">

@@ -6,3 +6,4 @@ For further details about the project requirements, consult the [README](https:/
 
 # Process topology
 
+[[Architecture/process.jpg]]

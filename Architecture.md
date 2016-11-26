@@ -14,3 +14,9 @@ The following diagram presents the main components per process:
 <img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/Diagram3.jpg" width="900" alt="compontents">
 
 The components' descriptions:
+
+* Extern device
+* Operating system
+* Controller
+* View
+* Model 

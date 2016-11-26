@@ -28,3 +28,9 @@ The components' descriptions:
     + _UserInterface_ - a graphical interface for managing the hand movements 
 * **Model**
     + _"Database"_ - it stores the recognized hand movements and other information
+
+#Significant decisions
+1. Use C# for the backend and frontend.
+2. Use git as version control system.
+3. Host code open-source on gitHub.
+4. Use Scrum framework for managing product development.

@@ -14,6 +14,10 @@ The project consists of the following processes:
 1. **Computer** - the client is any computer which has Windows operating system, dedicated video card and USB 3.0 port 
 2. **Kinect** - a motion sensing input devices by Microsoft for Xbox 360 and Xbox One
 
+#Communication between processes
+The processes communicate using the following protocols:
+
+
 #Components
 The following diagram presents the main components per process:
 

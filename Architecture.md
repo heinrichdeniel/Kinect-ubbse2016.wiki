@@ -6,4 +6,4 @@ For further details about the project requirements, consult the [README](https:/
 
 # Process topology
 
-![kep](https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/process.png)
+![kep|width=100px](https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/process.png)

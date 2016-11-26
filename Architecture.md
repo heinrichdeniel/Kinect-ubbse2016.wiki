@@ -17,6 +17,7 @@ The project consists of the following processes:
 #Communication between processes
 The processes communicate using the following protocols:
 
+* The Kinect sends data to the Computer
 
 #Components
 The following diagram presents the main components:

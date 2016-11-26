@@ -20,11 +20,11 @@ The components' descriptions:
 * **Operating system**
     + _Windows_ - graphical operating systems developed, marketed, and sold by Microsoft
 * **Controller**
-    + _Service_
-    + _Hand mocement analysis_
-    + _Mouse manipulation_
-    + _Keyboard manipulation_
+    + _Service_ - a Windows Service for recognizing the Kinect connected by USB 3.0
+    + _Hand movement analysis_ - analyses the data received form the Kinect
+    + _Mouse manipulation_ - signals the Windows so that it can execute a mouse action
+    + _Keyboard manipulation_ signals the Windows so that it can execute a keyboard action
 * **View**
-    + _UserInterface_
+    + _UserInterface_ - a graphical interface for managing the hand movements 
 * **Model**
-    + _"Database"_
+    + _"Database"_ - it stores the recognized hand movements and other information

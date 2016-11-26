@@ -7,3 +7,5 @@ For further details about the project requirements, consult the [README](https:/
 # Process topology
 
 ![kep|width=100px](https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/process.png)
+
+<img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/process.png" width="48" alt="kep">

@@ -18,13 +18,13 @@ The components' descriptions:
 * **Extern device**
     + _Kinect_ - motion sensing input devices by Microsoft for Xbox 360 and Xbox One
 * **Operating system**
-    + Windows
+    + _Windows_
 * **Controller**
-    + Service
-    + Hand mocement analysis
-    + Mouse manipulation
-    + Keyboard manipulation
+    + _Service_
+    + _Hand mocement analysis_
+    + _Mouse manipulation_
+    + _Keyboard manipulation_
 * **View**
-    + UserInterface
+    + _UserInterface_
 * **Model**
-    + "Database"
+    + _"Database"_

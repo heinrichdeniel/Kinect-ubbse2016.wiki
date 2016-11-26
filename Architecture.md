@@ -19,7 +19,7 @@ The processes communicate using the following protocols:
 
 
 #Components
-The following diagram presents the main components per process:
+The following diagram presents the main components:
 
 <img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/Diagram3.jpg" width="900" alt="compontents">
 

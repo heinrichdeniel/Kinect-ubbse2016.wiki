@@ -15,8 +15,16 @@ The following diagram presents the main components per process:
 
 The components' descriptions:
 
-* Extern device
-* Operating system
-* Controller
-* View
-* Model 
+* **Extern device**
+    + Kinect
+* **Operating system**
+    + Windows
+* **Controller**
+    + Service
+    + Hand mocement analysis
+    + Mouse manipulation
+    + Keyboard manipulation
+* **View**
+    + UserInterface
+* **Model**
+    + "Database"

@@ -23,7 +23,7 @@ The components' descriptions:
     + _Service_ - a Windows Service for recognizing the Kinect connected by USB 3.0
     + _Hand movement analysis_ - analyses the data received form the Kinect
     + _Mouse manipulation_ - signals the Windows so that it can execute a mouse action
-    + _Keyboard manipulation_ signals the Windows so that it can execute a keyboard action
+    + _Keyboard manipulation_ - signals the Windows so that it can execute a keyboard action
 * **View**
     + _UserInterface_ - a graphical interface for managing the hand movements 
 * **Model**

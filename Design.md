@@ -9,5 +9,5 @@ UserInterface, Key input XML
 * [Builder Pattern](https://www.tutorialspoint.com/design_pattern/builder_pattern.htm) - 
 Kinect command -> Key input manager -> Windows
 
-* [Command Pattern](https://www.tutorialspoint.com/design_pattern/command_pattern.htm) -  
+* [Command Pattern](https://www.tutorialspoint.com/design_pattern/command_pattern.htm) - 
 Which class will procces the kinect action

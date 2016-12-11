@@ -26,5 +26,4 @@ Model, View, Controller
 
 Design UML diagram for a few classes 
 
-<img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/Design1.jpg" width="250"
-alt="Design">  
+<img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/Design1.jpg" alt="Design">  

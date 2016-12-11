@@ -35,4 +35,7 @@ Issue number: 14
 
 When the GUI is started, a taskbar icon appears. On double click (issue number: 22) the GUI, on right click (issue number: 21) a Settings menu list appears.
 
+[Sequence Diagram](https://github.com/heinrichdeniel/Kinect-ubbse2016/blob/master/Architecture/Sequence1.jpg) for a scenerio 
+
+<img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/Sequence1.jpg" alt="Sequence">
  

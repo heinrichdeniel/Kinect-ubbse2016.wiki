@@ -28,4 +28,11 @@ Model, View, Controller
 
 <img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/Design2.jpg" alt="Design">
 
-#❙❡q✉❡♥❝❡ ❞✐❛❣r❛♠ ♦❢ ♦♥❡ s❝❡♥❛r✐♦  
+#Sequence diagram
+
+Scenerio - Taskbar Icon
+Issue number: 14
+
+When the GUI is started, a taskbar icon appears. On double click (issue number: 22), the GUI, on right click (issue number: 21) a Settings menu list appears.
+
+ 

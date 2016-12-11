@@ -10,4 +10,7 @@ UserInterface, Key input XML
 Kinect command -> Key input manager -> Windows
 
 * [Command Pattern](https://www.tutorialspoint.com/design_pattern/command_pattern.htm) - 
-Which class will procces the kinect action
+Which class will procces the Kinect action
+
+* [Observer Pattern](https://www.tutorialspoint.com/design_pattern/observer_pattern.htm) - 
+When Kinect is connected notify the analyzer  

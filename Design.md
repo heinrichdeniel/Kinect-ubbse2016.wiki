@@ -1,3 +1,7 @@
+#Document scope
+
+This document contains the overview of the design of the [Kinect-ubbse2016](https://github.com/heinrichdeniel/Kinect-ubbse2016) project.
+
 #Design Patterns
 
 * [Factory Pattern](https://www.tutorialspoint.com/design_pattern/factory_pattern.htm) - 

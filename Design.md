@@ -10,4 +10,4 @@ UserInterface, Key input XML
 Kinect command -> Key input manager -> Windows
 
 * [Command Pattern](https://www.tutorialspoint.com/design_pattern/command_pattern.htm) -  
-Kinect command -> decide what class will procces it
+Kinect command, decide what class will procces it

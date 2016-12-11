@@ -21,3 +21,10 @@ When Kinect is connected notify the analyzer and GUI
 
 * [MVC Pattern](https://www.tutorialspoint.com/design_pattern/mvc_pattern.htm)
 Model, View, Controller
+
+#Design UML
+
+Design UML diagram for a few classes 
+
+<img src="https://raw.githubusercontent.com/heinrichdeniel/Kinect-ubbse2016/master/Architecture/Design1.jpg" width="250"
+alt="Design">  

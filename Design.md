@@ -13,4 +13,4 @@ Kinect command -> Key input manager -> Windows
 Which class will procces the Kinect action
 
 * [Observer Pattern](https://www.tutorialspoint.com/design_pattern/observer_pattern.htm) - 
-When Kinect is connected notify the analyzer  
+When Kinect is connected notify the analyzer and GUI 

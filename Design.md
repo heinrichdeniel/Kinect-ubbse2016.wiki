@@ -33,6 +33,6 @@ Model, View, Controller
 Scenerio - Taskbar Icon <br>
 Issue number: 14
 
-When the GUI is started, a taskbar icon appears. On double click (issue number: 22), the GUI, on right click (issue number: 21) a Settings menu list appears.
+When the GUI is started, a taskbar icon appears. On double click (issue number: 22) the GUI, on right click (issue number: 21) a Settings menu list appears.
 
  
